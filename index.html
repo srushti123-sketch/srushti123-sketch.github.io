@@ -7,45 +7,44 @@
 *{box-sizing:border-box;margin:0;padding:0;font-family:system-ui,-apple-system,sans-serif}
 body{background:radial-gradient(circle at top,#172554,#090d16 70%);color:#f1f5f9;line-height:1.6}
 a{color:inherit;text-decoration:none}
-.nav{position:sticky;top:0;background:rgba(9,13,22,.85);backdrop-filter:blur(10px);border-bottom:1px solid rgba(148,163,184,.15);padding:15px 6%;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;z-index:10}
-.logo{font-weight:800;font-size:1.3rem;color:#38bdf8}
-.links{display:flex;gap:16px;font-size:.92rem;color:#cbd5e1}
+.nav{position:sticky;top:0;background:rgba(9,13,22,.9);backdrop-filter:blur(10px);border-bottom:1px solid rgba(148,163,184,.15);padding:14px 5%;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;z-index:10}
+.logo{font-weight:800;font-size:1.25rem;color:#38bdf8}
+.links{display:flex;flex-wrap:wrap;gap:12px;font-size:.86rem;color:#cbd5e1}
 .links a:hover{color:#38bdf8}
-.hero{text-align:center;padding:50px 6% 36px;max-width:780px;margin:auto}
-.avatar{width:155px;height:155px;border-radius:50%;object-fit:cover;border:4px solid #a855f7;box-shadow:0 0 30px rgba(168,85,247,.45);animation:float 3.5s ease-in-out infinite;background:#0f172a}
+.hero{text-align:center;padding:45px 6% 32px;max-width:780px;margin:auto}
+.avatar{width:150px;height:150px;border-radius:50%;object-fit:cover;border:4px solid #a855f7;box-shadow:0 0 30px rgba(168,85,247,.45);animation:float 3.5s ease-in-out infinite;background:#0f172a}
 @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
-.badge{display:inline-block;margin:20px 0 12px;padding:6px 16px;border-radius:99px;font-size:.84rem;background:rgba(16,185,129,.12);border:1px solid rgba(16,185,129,.4);color:#34d399}
-h1{font-size:2.15rem;font-weight:800;color:#fff;margin-bottom:6px}
+.badge{display:inline-block;margin:18px 0 12px;padding:6px 15px;border-radius:99px;font-size:.83rem;background:rgba(16,185,129,.12);border:1px solid rgba(16,185,129,.4);color:#34d399}
+h1{font-size:2.1rem;font-weight:800;color:#fff;margin-bottom:6px}
 .typing-box{font-size:1.15rem;color:#38bdf8;font-weight:600;min-height:30px;margin-bottom:14px}
 .cursor{border-right:2px solid #38bdf8;padding-right:3px;animation:blink .7s infinite}
 @keyframes blink{50%{border-color:transparent}}
-.bio{color:#cbd5e1;font-size:.98rem;max-width:620px;margin:0 auto 24px}
-.btns{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
-.btn{padding:11px 22px;border-radius:10px;font-weight:600;font-size:.92rem;transition:.25s}
-.btn-p{background:linear-gradient(90deg,#0284c7,#7c3aed);color:#fff;box-shadow:0 6px 20px rgba(124,58,237,.35)}
-.btn-s{background:rgba(30,41,59,.75);border:1px solid rgba(148,163,184,.25)}
-.btn:hover{transform:translateY(-2px)}
-section{max-width:900px;margin:30px auto;padding:0 6%}
-h2{font-size:1.45rem;color:#fff;margin-bottom:16px;border-left:4px solid #38bdf8;padding-left:12px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
-.card{background:rgba(30,41,59,.5);border:1px solid rgba(148,163,184,.16);border-radius:14px;padding:20px;transition:.25s}
-.card:hover{border-color:#38bdf8;transform:translateY(-3px)}
-.card h3{font-size:1.06rem;color:#38bdf8;margin-bottom:6px}
+.bio{color:#cbd5e1;font-size:.96rem;max-width:620px;margin:0 auto 22px}
+.btns{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.btn{padding:10px 20px;border-radius:10px;font-weight:600;font-size:.9rem}
+.btn-p{background:linear-gradient(90deg,#0284c7,#7c3aed);color:#fff}
+.btn-s{background:rgba(30,41,59,.8);border:1px solid rgba(148,163,184,.25)}
+section{max-width:900px;margin:28px auto;padding:0 6%}
+h2{font-size:1.4rem;color:#fff;margin-bottom:14px;border-left:4px solid #38bdf8;padding-left:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:15px}
+.card{background:rgba(30,41,59,.55);border:1px solid rgba(148,163,184,.18);border-radius:14px;padding:18px}
+.card h3{font-size:1.05rem;color:#38bdf8;margin-bottom:6px}
 .card p{font-size:.9rem;color:#cbd5e1}
-.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
 .tag{font-size:.82rem;padding:5px 12px;border-radius:8px;background:rgba(56,189,248,.14);color:#7dd3fc}
-footer{text-align:center;padding:28px 6%;color:#94a3b8;font-size:.85rem;border-top:1px solid rgba(148,163,184,.12);margin-top:36px}
+.tag-p{background:rgba(168,85,247,.18);color:#e9d5ff;border:1px solid rgba(168,85,247,.35)}
+footer{text-align:center;padding:26px 6%;color:#94a3b8;font-size:.84rem;border-top:1px solid rgba(148,163,184,.12);margin-top:34px}
 </style>
 </head>
 <body>
-<nav class="nav"><div class="logo">Srushti.dev</div><div class="links"><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#certs">Certifications</a><a href="#edu">Education</a><a href="#contact">Contact</a></div></nav>
+<nav class="nav"><div class="logo">Srushti.Developer</div><div class="links"><a href="#skills">Skills</a><a href="#strengths">Strengths</a><a href="#projects">Projects</a><a href="#certs">Certifications</a><a href="#edu">Education</a></div></nav>
 <div class="hero">
 <img class="avatar" src="https://github.com/srushti123-sketch.png" alt="Srushti Shekhar Patil">
 <div><span class="badge">● Open to Software Development & IT Internships</span></div>
 <h1>Srushti Shekhar Patil</h1>
 <div class="typing-box"><span id="typed" class="cursor"></span></div>
 <p class="bio">Detail-oriented B.Tech Information Technology undergraduate (2024–2028) at Matoshri College of Engineering and Research Centre, Nashik. Passionate about writing clean, logical code in C, C++, Python, and building modern web interfaces.</p>
-<div class="btns" id="contact">
+<div class="btns">
 <a class="btn btn-p" href="https://www.linkedin.com/in/srushti-patil-a781b23b7" target="_blank">LinkedIn Profile</a>
 <a class="btn btn-s" href="https://github.com/srushti123-sketch" target="_blank">GitHub</a>
 <a class="btn btn-s" href="mailto:srushtishekharpatil@gmail.com">Email Me</a>
@@ -56,11 +55,33 @@ footer{text-align:center;padding:28px 6%;color:#94a3b8;font-size:.85rem;border-t
 <span class="tag">C</span><span class="tag">C++</span><span class="tag">Python (Learning)</span><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">SQL</span><span class="tag">Git & GitHub</span><span class="tag">MS Excel & PowerPoint</span><span class="tag">Problem-Solving</span><span class="tag">Effective Communication</span>
 </div></div>
 </section>
+<section id="strengths"><h2>Personal Strengths</h2>
+<div class="card"><div class="tags">
+<span class="tag tag-p">Willingness to Learn</span><span class="tag tag-p">Persistence</span><span class="tag tag-p">Adaptability</span><span class="tag tag-p">Attention to Detail</span><span class="tag tag-p">Self-Improvement Mindset</span>
+</div></div>
+</section>
 <section id="projects"><h2>Projects</h2><div class="grid">
 <div class="card"><h3>Student Record Management System (C++)</h3><p>Console-based application managing 500+ student records using OOP & File Handling; reduced manual search time by 65% with 100% data accuracy.</p></div>
 <div class="card"><h3>Mini Banking & Transaction System (C)</h3><p>Menu-driven banking program for account creation, deposits & withdrawals; minimized calculation errors by 90% and boosted speed by 50%.</p></div>
 </div></section>
 <section id="certs"><h2>Certifications & Workshops</h2><div class="grid">
 <div class="card"><h3>DATAVERSE 3.0 – Data Science Workshop</h3><p>Techfest, IIT Bombay & Craw Cyber Security (Dec 2026)</p></div>
-<div class=
-
+<div class="card"><h3>4-Week Virtual Internship in Python</h3><p>CODSOFT — Completed Python Programming Tasks</p></div>
+<div class="card"><h3>Programming Fundamentals using Python</h3><p>Infosys Springboard (Currently Pursuing)</p></div>
+</div></section>
+<section id="edu"><h2>Education Details</h2><div class="grid">
+<div class="card"><h3>B.Tech — Information Technology (2024 – 2028)</h3><p>Matoshri College of Engineering and Research Centre, Nashik (Pursuing)</p></div>
+<div class="card"><h3>Higher Secondary (12th) — 82.20%</h3><p>Maharashtra State Board (2024)</p></div>
+<div class="card"><h3>Secondary School (10th) — 86.20%</h3><p>Maharashtra State Board (2022)</p></div>
+</div></section>
+<footer>© 2026 Srushti Shekhar Patil • Nashik, Maharashtra</footer>
+<script>
+const words=["Aspiring Software Development Intern","B.Tech IT Undergraduate","C, C++ & Python Programmer","Web Development Enthusiast"];
+let i=0,j=0,del=false;
+function type(){const w=words[i];document.getElementById("typed").textContent=w.slice(0,j);
+if(!del&&j++===w.length){del=true;setTimeout(type,1400);return}
+if(del&&j--===0){del=false;i=(i+1)%words.length}
+setTimeout(type,del?45:85)}type();
+</script>
+</body>
+</html>
